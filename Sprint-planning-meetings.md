@@ -1,0 +1,1 @@
+[First sprint planning meeting](https://drive.google.com/file/d/1O19ZXFFEVeCecaP_muhbOpjfnR7-7oMX/view?usp=sharing)
