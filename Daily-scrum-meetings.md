@@ -1,6 +1,6 @@
 ### 24-08-2021
-##* Start : 10:15 - 10:35 am
-> #Attendees
+## Start : 10:15 - 10:35 am
+> # Attendees
 > Vukosi
 > Thabiso
 > Mulalo
