@@ -1,18 +1,18 @@
-### 24-08-2021
-## Start : 10:15 - 10:35 am
-> # Attendees
- *  Vukosi Moyane 
- *  Thabiso kobe
- *  Motsoaledi Matlala
- *  Mulalo Moditambi
- *  Mbusiso Siso
+> ### 24-08-2021
+> ## Start : 10:15 - 10:35 am
+> > # Attendees
+>  *  Vukosi Moyane 
+>  *  Thabiso kobe
+>  *  Motsoaledi Matlala
+>  *  Mulalo Moditambi
+>  *  Mbusiso Siso
 
 
-***
+> ***
 
-* Thabiso K complained of not being able to run/compile the project from a web
-* Vukosi volunteered to help Thabiso k
-* Mbusiso S asked about whether the systems architecture of the website would need to be changed
-* Thabiso K pointed out that since the web version of the wits overflow app is still the same for the time being so the system would remain the same
-* Dev team agreed with the Thabiso K statements about the system architecture
+> * Thabiso K complained of not being able to run/compile the project from a web
+> * Vukosi volunteered to help Thabiso k
+> * Mbusiso S asked about whether the systems architecture of the website would need to be changed
+> * Thabiso K pointed out that since the web version of the wits overflow app is still the same for the time being so the system would remain the same
+> * Dev team agreed with the Thabiso K statements about the system architecture
 
