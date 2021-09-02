@@ -1,10 +1,12 @@
 ### 24-08-2021
 ## Start : 10:15 - 10:35 am
 > # Attendees
-> Vukosi
-> Thabiso
-> Mulalo
-> Mbusiso
+ Vukosi Moyane
+ Thabiso kobe
+ Motsoaledi Matlala
+ Mulalo Moditambi
+ Mbusiso Siso
+
 
 * Thabiso K complained of not being able to run/compile the project from a web
 * Vukosi volunteered to help Thabiso k
