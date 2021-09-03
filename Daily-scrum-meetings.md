@@ -31,10 +31,34 @@
 > * Thabiso K confirmed that he managed to get the project to run/compile 
 > * The rest of the team were content and did not raise any issues that were impeding them from completing their assigned tasks
 
-> **
+> ***
 
-> # Date : 01-0-2021
+> # Date : 01-09-2021
 > ## Start : 10:00 - 10:15 am
 > > # Attendees
+>  *  Vukosi Moyane 
+>  *  Thabiso kobe
+>  *  Cameron C
+>  *  Mulalo Moditambi
+
+> ***
+> * The rest of the team were content and did not raise any issues that were impeding them from completing their assigned tasks
+> ***
+
+
+> # Date : 01-09-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+>  *  Vukosi Moyane 
+>  *  Thabiso kobe
+>  *  Motsoaledi Matlala
+>  *  Mulalo Moditambi
+> ***
+> * Motsoaledi M expressed concerns about the lack of daily scrum meetings and low attendance
+> * Mulalo M indicated that he wasn't able to work nor attend some of the meetings because of personal reasons
+> * Mulalo M promised that he'll be working on writing tests the sign-in page and the home page
+> * Motsoaledi said he'd also be working on tests using mokito as a frame work
+> ***
+
 
 
