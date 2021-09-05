@@ -33,7 +33,7 @@
 
 > ***
 
-> # Date : 01-09-2021
+> # Date : 26-08-2021
 > ## Start : 10:00 - 10:15 am
 > > # Attendees
 >  *  Vukosi Moyane 
