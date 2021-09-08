@@ -16,7 +16,7 @@
 > What did we learn
 > - More detail in setting up the environment and testing.
 
-What can we do for the next sprint?
-- Better fimiliarise ourselves with the repo and the code coverage
+> What can we do for the next sprint?
+> - Better familiarise ourselves with the repo and the code coverage
 
-
+> ***
