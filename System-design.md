@@ -82,13 +82,33 @@ The diagram below details the basic moderation workflow.
 
 ![Moderation Workflow](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Moderation%20Workflow.png)
 
-## UI Design
+## Website UI design
 
 ### Login / Welcome Page
 
-When the user accesses the app, if they are not yet authenticated they will be redirected to a welcome screen where they will be introducted to the application and asked to log in.
+When the user accesses the website, if they are not yet authenticated they will be redirected to a welcome screen where they will be introduced to the website and asked to log in.
 
-![Login / Welcome Page](https://github.com/KingVukosi/wits-overflow/blob/system-design/assets/images/UI%20Design-Log%20in.png)
+![Login / Welcome Page](https://github.com/KingVukosi/wits-overflow/blob/main/assets/images/webiste%20login%20UI.png)
+
+### Home Page
+
+The user is then redirected to the home page which provides all navigational tools and displays posts with recent activity, the user's favourites and the user's own posts. From the home page the user can navigate to posted questions, post their own question and to the user's profile page
+
+![Home Page](https://github.com/KingVukosi/wits-overflow/blob/main/assets/images/webiste%20home%20page%20UI.png)
+
+### Question (and Answers) Page
+
+When the user clicks on a question link in the news feed, they are redirected to the questions detail page.  Here they can add or edit a question (if they are the original author of the question) or add answers to the questions (and comments on both).  The user can also upvote / downvote answers made by other users and upvote / downvote the original question if it was a particularly good or bad question. The user can also favourite questions they might find useful.
+
+![Questions and Answers](https://github.com/KingVukosi/wits-overflow/blob/main/assets/images/webiste%20question%20page%20UI.png)
+
+## App UI Design
+
+### Login / Welcome Page
+
+When the user accesses the app, if they are not yet authenticated they will be redirected to a welcome screen where they will be introduced to the application and asked to log in.
+
+![Login / Welcome Page](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/UI%20Design-Log%20in.png)
 
 ### Course and Module Favourite Management Page
 
