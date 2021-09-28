@@ -59,6 +59,30 @@
 > * Mulalo M promised that he'll be working on writing tests the sign-in page and the home page
 > * Motsoaledi said he'd also be working on tests using mokito as a frame work
 > ***
-
+> # Date : 06-09-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+>  *  Vukosi M 
+>  *  Thabiso k
+>  *  Motsoaledi M
+>  *  Mulalo M
+>  * Cameron C
+>  * Mbusiso S
+> ***
+> * Thabiso K said confessed that he was not working on anything
+> * The rest of the team said everything is going well on their end
+> ***
+> # Date : 11-09-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+>  *  Vukosi Moyane 
+>  *  Thabiso kobe
+>  *  Motsoaledi Matlala
+>  *  Mulalo Moditambi
+>  * Mbusiso S
+> ***
+> * Mulalo M said that he has been experiencing connectivity issues and wasn't able to get anything done in the past few days
+> * The rest of the team had no other issues 
+> ***  
 
 
