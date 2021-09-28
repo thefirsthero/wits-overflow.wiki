@@ -12,7 +12,7 @@ The diagram below details the high-level view of the application and technology 
 
 The following diagram gives a view on the deployment solution for the applications and database.
 
-![Deployment Diagram](https://github.com/gltch/wits-overflow/blob/system-design/assets/diagrams/deployment.jpg)
+![Deployment Diagram](https://github.com/KingVukosi/wits-overflow/blob/pre/assets/diagrams/deployment.jpg)
 
 ## Database Design
 
