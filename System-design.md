@@ -88,7 +88,7 @@ The diagram below details the basic moderation workflow.
 
 When the user accesses the app, if they are not yet authenticated they will be redirected to a welcome screen where they will be introducted to the application and asked to log in.
 
-![Login / Welcome Page](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/UI%20Design-Log%20in.png)
+![Login / Welcome Page](https://github.com/KingVukosi/wits-overflow/blob/system-design/assets/images/UI%20Design-Log%20in.png)
 
 ### Course and Module Favourite Management Page
 
