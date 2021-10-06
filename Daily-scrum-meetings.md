@@ -79,10 +79,20 @@
 >  *  Thabiso kobe
 >  *  Motsoaledi Matlala
 >  *  Mulalo Moditambi
->  * Mbusiso S
+>  *  Mbusiso S
 > ***
 > * Mulalo M said that he has been experiencing connectivity issues and wasn't able to get anything done in the past few days
 > * The rest of the team had no other issues 
-> ***  
+> ***
+> # Date : 29-09-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+>  *  Vukosi M 
+>  *  Thabiso K
+>  *  Cameron C
+>  *  Mulalo M
+
+> ***
+> *  
 
 
