@@ -162,7 +162,10 @@
 > # Date : 11-11-2021
 > ## Start : 10:00 - 10:15 am
 > > # Attendees
->  
+> Vukosi M
+> Mulalo M
+> Cameron C
 > ***
 > > # Notes
+> We're all gonna gonna keep working at the user stories we've been working at completing
 >
