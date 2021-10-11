@@ -92,7 +92,75 @@
 >  *  Cameron C
 >  *  Mulalo M
 
+> ***************************************************************************************************
+> # Date : 29-10-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+>  
 > ***
-> *  
+> > # Notes
+>
 
+> # Date : 30-10-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+>  
+> ***
+> > # Notes
+>
 
+> # Date : 01-11-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+>  
+> ***
+> > # Notes
+>
+
+> # Date : 04-11-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+>  
+> ***
+> > # Notes
+>
+
+> # Date : 05-11-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+>  
+> ***
+> > # Notes
+>
+
+> # Date : 06-11-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+>  
+> ***
+> > # Notes
+>
+
+> # Date : 07-11-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+>  
+> ***
+> > # Notes
+>
+
+> # Date : 08-11-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+>  
+> ***
+> > # Notes
+>
+
+> # Date : 11-11-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+>  
+> ***
+> > # Notes
+>
