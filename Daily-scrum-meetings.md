@@ -110,7 +110,6 @@
 >  *  Mulalo M
 > ***
 > > # Notes
-
 >  No one had any concerns to raise. Seems all is going well.
 
 > # Date : 01-10-2021
@@ -120,7 +119,7 @@
 >  *  Motsoaledi Matlala 
 > ***
 > > # Notes
->
+>  No one had any concerns to raise. Seems all is going well.
 
 > # Date : 04-10-2021
 > ## Start : 10:00 - 10:15 am
@@ -131,7 +130,7 @@
 >  *  Mulalo M
 > ***
 > > # Notes
->
+>  No one had any concerns to raise. Seems all is going well.
 
 > # Date : 05-10-2021
 > ## Start : 10:00 - 10:15 am
@@ -140,7 +139,7 @@
 >  *  Motsoaledi Matlala 
 > ***
 > > # Notes
->
+> Reuben raised concerns about testing to increase our code coverage coverage, as well as testing the new additions to the code space.
 
 > # Date : 06-10-2021
 > ## Start : 10:00 - 10:15 am
@@ -149,7 +148,7 @@
 >  *  Mulalo M 
 > ***
 > > # Notes
->
+>  No one had any concerns to raise. Seems all is going well.
 
 > # Date : 07-10-2021
 > ## Start : 10:00 - 10:15 am
@@ -159,7 +158,7 @@
 >  *  Mulalo M  
 > ***
 > > # Notes
->
+> Mulalo mentioned he was struggling with the notifications user story.
 
 > # Date : 08-10-2021
 > ## Start : 10:00 - 10:15 am
@@ -170,7 +169,7 @@
 >  *  Mbusiso S
 > ***
 > > # Notes
->
+> Reuben took over the notifications user story.
 
 > # Date : 11-10-2021
 > ## Start : 10:00 - 10:15 am
@@ -181,7 +180,6 @@
 > ***
 > > # Notes
 > We're all gonna gonna keep working at the user stories we've been working at completing
->
 
 > # Date : 12-10-2021
 > ## Start : 10:00 - 10:15 am
