@@ -186,9 +186,9 @@
 > # Date : 12-10-2021
 > ## Start : 10:00 - 10:15 am
 > > # Attendees
-> Motsoaledi M
-> Mulalo M
-> Cameron C
+> * Motsoaledi M
+> * Mulalo M
+> * Cameron C
 > ***
 > > # Notes
 > Discussed final preparation for the sprint review and retrospective meetings
