@@ -84,82 +84,95 @@
 > * Mulalo M said that he has been experiencing connectivity issues and wasn't able to get anything done in the past few days
 > * The rest of the team had no other issues 
 > ***
-> # Date : 29-09-2021
-> ## Start : 10:00 - 10:15 am
-> > # Attendees
->  *  Vukosi M 
->  *  Thabiso K
->  *  Cameron C
->  *  Mulalo M
-
+>
 > ***************************************************************************************************
 > ## Sprint 2.3
 >****************************************************************************************************
-> # Date : 29-10-2021
+> # Date : 29-09-2021
 > ## Start : 10:00 - 10:15 am
 > > # Attendees
->  
+> *  Vukosi M
+>  *  Cameron C 
+>  *  Mulalo M
+>  *  Mbusiso S
+>  *  Motsoaledi Matlala
+> ***
+> > # Notes
+> We created user stories on taiga
+> We decided to assign user stories to ourselves as we progress on taiga 
+
+> # Date : 30-09-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+> *  Vukosi M
+>  *  Motsoaledi Matlala 
+>  *  Cameron C
+>  *  Mulalo M
+> ***
+> > # Notes
+
+>  No one had any concerns to raise. Seems all is going well.
+
+> # Date : 01-10-2021
+> ## Start : 10:00 - 10:15 am
+> > # Attendees
+> *  Vukosi M
+>  *  Motsoaledi Matlala 
 > ***
 > > # Notes
 >
 
-> # Date : 30-10-2021
+> # Date : 04-10-2021
 > ## Start : 10:00 - 10:15 am
 > > # Attendees
->  
+> *  Vukosi M  
+>  *  Cameron C
+>  *  Thabiso K
+>  *  Mulalo M
 > ***
 > > # Notes
 >
 
-> # Date : 01-11-2021
+> # Date : 05-10-2021
 > ## Start : 10:00 - 10:15 am
 > > # Attendees
->  
+> *  Vukosi M 
+>  *  Motsoaledi Matlala 
 > ***
 > > # Notes
 >
 
-> # Date : 04-11-2021
+> # Date : 06-10-2021
 > ## Start : 10:00 - 10:15 am
 > > # Attendees
->  
+> *  Vukosi M 
+>  *  Mulalo M 
 > ***
 > > # Notes
 >
 
-> # Date : 05-11-2021
+> # Date : 07-10-2021
 > ## Start : 10:00 - 10:15 am
 > > # Attendees
->  
+> *  Vukosi M
+>  *  Motsoaledi Matlala
+>  *  Mulalo M  
 > ***
 > > # Notes
 >
 
-> # Date : 06-11-2021
+> # Date : 08-10-2021
 > ## Start : 10:00 - 10:15 am
 > > # Attendees
->  
+> *  Vukosi M  
+>  *  Motsoaledi Matlala
+>  *  Cameron C
+>  *  Mbusiso S
 > ***
 > > # Notes
 >
 
-> # Date : 07-11-2021
-> ## Start : 10:00 - 10:15 am
-> > # Attendees
->  
-> ***
-> > # Notes
->
-
-> # Date : 08-11-2021
-> ## Start : 10:00 - 10:15 am
-> > # Attendees
->  
-> ***
-> > # Notes
->
-
-> # Date : 11-11-2021
+> # Date : 11-10-2021
 > ## Start : 10:00 - 10:15 am
 > > # Attendees
 > Vukosi M
