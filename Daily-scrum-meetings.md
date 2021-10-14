@@ -191,3 +191,17 @@
 > > # Notes
 > Discussed final preparation for the sprint review and retrospective meetings
 >
+
+> # Date : 14-10-2021
+> ## Start : 10:00 - 10:05 am
+> > # Attendees
+>  *  Vukosi Moyane 
+>  *  Mulalo Moditambi
+>  *  Mbusiso Siso
+>  *  Cameron C
+
+> ***
+
+>  *  Vukosi checked whether or not everyone has assigned themselves user stories
+>  *  Mulalo and Mbusiso confirmed that they will assign later today
+>  *  Cameron confirmed he has assigned himself a user story
