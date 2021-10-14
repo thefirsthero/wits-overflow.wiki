@@ -201,7 +201,7 @@
 >  *  Cameron C
 
 > ***
-
+> > # Notes
 >  *  Vukosi checked whether or not everyone has assigned themselves user stories
 >  *  Mulalo and Mbusiso confirmed that they will assign later today
 >  *  Cameron confirmed he has assigned himself a user story
