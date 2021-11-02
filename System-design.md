@@ -132,3 +132,9 @@ The news feed (home page) will have a simple layout just containing the bare min
 When the user clicks on a question link in the news feed, they are redirected to the questions detail page.  Here they can add or edit a question (if they are the original author of the question) or add answers to the questions (and comments on both).  The user can also upvote / downvote answers made by other users and upvote / downvote the original question if it was a particularly good or bad question.
 
 ![Questions and Answers](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/UI%20Design-Question%20Page.png)
+
+### Quiz Page
+
+When the teacher chooses to create a quiz they are redirected to the quiz page. Here they can make a quiz consisting of a title and questions which may be long answer format or MCQ. They can also publish the quiz by pressing on the publish quiz button.
+
+![Quiz Page] (https://github.com/KingVukosi/wits-overflow/blob/MbusisoQuizPageDiagam/assets/diagrams/QuizPage.jpg)
