@@ -20,3 +20,26 @@
 > - Better familiarise ourselves with the repo and the code coverage
 
 > ***
+
+# Tuesday- 12/10/2021
+> Attendees
+> * Motsoaledi Matlala
+> * Cameron Cafferty
+> * Thabiso Kobe
+> * Mbusiso Siso
+> * Vukosi Moyane
+> * Mulalo Moditambi
+> ***
+> * What went well?
+> - Got all user stories done except for one which was done but causing issues with the code coverage 
+
+> What went wrong?
+> - We can't automate testing with flutter web if it uses html elements so we need to change all the image upload code to avoid using html elements
+
+> What did we learn
+> - Newer languages like flutter can be finicky at times
+
+> What can we do for the next sprint?
+> - Work together more to solve problems
+
+> ***
