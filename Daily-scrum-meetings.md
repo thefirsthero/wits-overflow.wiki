@@ -205,3 +205,9 @@
 >  *  Vukosi checked whether or not everyone has assigned themselves user stories
 >  *  Mulalo and Mbusiso confirmed that they will assign later today
 >  *  Cameron confirmed he has assigned himself a user story
+
+> ***************************************************************************************************
+> ## Sprint 2.4
+>****************************************************************************************************
+
+## [Sprint 2.4 Meetings](https://drive.google.com/file/d/1W9tx8bkQGcEdl2aDoIKSHNMClGqnB8pQ/view?usp=sharing)
