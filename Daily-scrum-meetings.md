@@ -209,5 +209,4 @@
 > ***************************************************************************************************
 > ## Sprint 2.4
 >****************************************************************************************************
-
-## [Sprint 2.4 Meetings](https://drive.google.com/file/d/1W9tx8bkQGcEdl2aDoIKSHNMClGqnB8pQ/view?usp=sharing)
+> ## [Sprint 2.4 Meetings](https://drive.google.com/file/d/1W9tx8bkQGcEdl2aDoIKSHNMClGqnB8pQ/view?usp=sharing)
