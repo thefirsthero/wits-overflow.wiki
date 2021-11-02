@@ -74,6 +74,10 @@ The diagram below details the basic workflow that a user (student) will follow w
 
 ![Moderation Workflow](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Student%20Workflow.png)
 
+The diagrams in the following image illustrate the activities of the core functionality of the web-app i.e "User" constitutes a teacher and/or student
+
+![Progress View](https://github.com/KingVukosi/wits-overflow/blob/pre/assets/images/ProcessView.drawio.png)
+
 ### Moderation
 
 To ensure that the system is used in a conscientious and fair manner, cerain users can be assigned the moderator role, which will allow them to moderate the posts of other users.  This includes being able to warn users when their posts do not adhere to the community standards / policies, temporarily ban or warn users when they do not adhere to the guidelines and delete posts if the posts are offensive or do not adhere to the system guideline.
