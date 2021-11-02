@@ -135,6 +135,6 @@ When the user clicks on a question link in the news feed, they are redirected to
 
 ### Quiz Page
 
-When the teacher chooses to create a quiz they are redirected to the quiz page. Here they can make a quiz consisting of a title and questions which may be long answer format or MCQ. They can also publish the quiz by pressing on the publish quiz button.
+When the teacher chooses to create a quiz they are redirected to the quiz page. Here they can make a quiz consisting of a title and questions which may be, long answer format or MCQ. They can also publish the quiz by pressing the publish quiz button.
 
-![Quiz Page] (https://github.com/KingVukosi/wits-overflow/blob/MbusisoQuizPageDiagam/assets/diagrams/QuizPage.jpg)
+![Quiz Page](https://github.com/KingVukosi/wits-overflow/blob/MbusisoQuizPageDiagam/assets/diagrams/QuizPage.jpg)
