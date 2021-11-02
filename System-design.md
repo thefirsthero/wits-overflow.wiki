@@ -76,7 +76,7 @@ The diagram below details the basic workflow that a user (student) will follow w
 
 ![Moderation Workflow](https://github.com/gltch/wits-overflow/blob/system-design/assets/images/Student%20Workflow.png)
 
-The diagrams in the following image illustrate the activities of the core functionality of the web-app on the left is an activity diagram for i.e "User" constitutes a teacher and/or student
+The diagrams in the following image illustrate the activities of the core functionality of the web-app on the left is an activity diagram for users creating/taking a quizz and on the right is for a user posting/answering a question i.e "User" constitutes a teacher and/or student
 
 ![Progress View](https://github.com/KingVukosi/wits-overflow/blob/pre/assets/images/ProcessView.drawio.png)
 
