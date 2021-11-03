@@ -43,3 +43,24 @@
 > - Work together more to solve problems
 
 > ***
+
+# Tuesday- 12/10/2021
+> Attendees
+> * Motsoaledi Matlala
+> * Mbusiso Siso
+> * Vukosi Moyane
+> * Mulalo Moditambi
+> ***
+> * What went well?
+> - Managed to finish most user stories despite missing members 
+
+> What went wrong?
+> - Didnt have enough people working on development due to personal reasons this slowed down how much work could be done and user stories that could be covered.
+
+> What did we learn
+> - Not starting with user stories in a timely fashion affects our long-term overall performance.
+
+> What can we do for the next sprint?
+> - N/A
+
+> ***
